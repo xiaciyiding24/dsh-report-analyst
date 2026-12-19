@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Listed company report analyst",
+    "description": "Adds a report-analyst skill that fetches quarterly, semi-annual and annual reports for a stock code and reporting period (three financial statements, key metrics, earnings previews/flash reports and announcement links) together with related news sentiment, then runs YoY/QoQ/multi-period trend analysis, peer benchmarking with percentile ranking, five-dimension quantitative scoring (profitability, growth, solvency, operations, cash flow) and financial red-flag screening. A rule engine writes Chinese highlights, risks, anomalies and trend notes and exports Word/PDF/PPT/Excel/Markdown/HTML; results sync to 11 knowledge-base targets (idempotent writes with failure isolation) and can be read back for cross-period comparison. Batch ranking across stocks and periods, a local SQLite scoring history and an offline demo mode with sample data are included. The skill runs when you ask to interpret an annual or quarterly report, compare peers, score financials, check red flags or export a research report; it uses existing tools to read public data and spends extra model requests, web fetches and local Python runs (3.9+ standard library only). No API key is required for the demo, scoring and export flows; knowledge-base credentials are user-supplied, and an unreachable data source degrades gracefully with a declaration in the report.",
+    "detail": "docs/DETAIL.md"
+  }
+}
