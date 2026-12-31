@@ -1,6 +1,6 @@
 # dsh-report-analyst
 
-**GitHub / GitHub**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-report-analyst/stargazers) · [Download release package / 下载插件包](https://github.com/xiaciyiding24/dsh-report-analyst/releases/download/v0.1.0/dsh-report-analyst-0.1.0.tgz) · [Release notes / 版本说明](https://github.com/xiaciyiding24/dsh-report-analyst/releases/tag/v0.1.0)
+**Project links / 项目入口**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-report-analyst/stargazers) · [Download release package / 下载插件包](https://github.com/xiaciyiding24/dsh-report-analyst/releases/download/v0.1.0/dsh-report-analyst-0.1.0.tgz) · [Release notes / 版本说明](https://github.com/xiaciyiding24/dsh-report-analyst/releases/tag/v0.1.0)
 
 
 Fetches listed-company periodic reports by stock code and period, runs vertical and peer comparisons with five-dimension scoring, and exports the analysis in six document formats.
